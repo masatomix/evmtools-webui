@@ -10,7 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     nodePolyfills({
-      include: ['buffer', 'stream', 'process'],
+      include: ['buffer', 'stream', 'process', 'path', 'fs', 'os', 'crypto'],
     }),
   ],
 })
